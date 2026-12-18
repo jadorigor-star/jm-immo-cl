@@ -6,7 +6,7 @@ name: Sonde RealAdvisor
       urls:
         description: "URL a sonder (une seule)"
         required: false
-        default: "https://realadvisor.ch/fr/acheter/canton-fribourg"
+        default: "https://realadvisor.ch/fr/acheter/commune-boudry,https://realadvisor.ch/fr/acheter/commune-jaun,https://realadvisor.ch/fr/acheter/canton-fribourg"
 
 jobs:
   sonder:
@@ -24,14 +24,14 @@ jobs:
           URLS: ${{ inputs.urls }}
         run: |
           mkdir -p diagnostic
-          node outils/sonde-realadvisor.js > diagnostic/sonde-realadvisor.txt 2>&1 || true
-          head -c 2500 diagnostic/sonde-realadvisor.txt
+          node outils/sonde-flux-ra.js > diagnostic/sonde-realadvisor.txt 2>&1 || true
+          head -c 6000 diagnostic/sonde-realadvisor.txt
       - name: Publier
         if: always()
         run: |
           git config user.name "JM Immo CI"
           git config user.email "ci@jm-immo.local"
-          git add -f diagnostic/sonde-realadvisor.txt outils/sonde-realadvisor.js || true
+          git add -f diagnostic/sonde-realadvisor.txt outils/sonde-flux-ra.js || true
           git commit -q -m "Sonde RealAdvisor [skip ci]" || echo "rien a committer"
           git pull --rebase -q || true
           git push || true
