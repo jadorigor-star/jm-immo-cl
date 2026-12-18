@@ -1,16 +1,3 @@
-=== https://realadvisor.ch/fr/acheter/commune-boudry
-HTTP 200 | url finale https://realadvisor.ch/fr/acheter/commune-boudry | html 442828 | server cloudflare
-titre : Bien immobilier à vendre à Boudry - 27 annonces
-push total 0 | push [1," 0 | flux 0
-"listing":{ dans flux 0 | dans html brut 0
-sale_price dans flux 0 | dans html 24
-property_main_type flux 0
-[ctx sale_price flux] (absent)
-[ctx listing flux] (absent)
-[debut flux] 
-[__NEXT_DATA__] false | liens detail 18
-[cloudflare/captcha] true
-[debut html] <!DOCTYPE html><html lang="fr"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" fetchPriority="high" imageSrcSet="https://img.realadvisor.ch/_/rs:fill:380:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1uZXVjaGF0ZWwuanBn.webp 380w, https://img.realadvisor.ch/_/rs:fill:412:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1uZXVjaGF0ZWwuanBn.webp 412w, https://img.realadvisor.ch/_/rs:fill:600:0:1:0/q:60/aH
 === https://realadvisor.ch/fr/acheter/commune-jaun
 HTTP 200 | url finale https://realadvisor.ch/fr/acheter/commune-jaun | html 268082 | server cloudflare
 titre : Bien immobilier à vendre à Jaun - 8 annonces
@@ -22,18 +9,5 @@ property_main_type flux 0
 [ctx listing flux] (absent)
 [debut flux] 
 [__NEXT_DATA__] false | liens detail 7
-[cloudflare/captcha] true
-[debut html] <!DOCTYPE html><html lang="fr"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" fetchPriority="high" imageSrcSet="https://img.realadvisor.ch/_/rs:fill:380:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1mcmlib3VyZy5qcGc=.webp 380w, https://img.realadvisor.ch/_/rs:fill:412:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1mcmlib3VyZy5qcGc=.webp 412w, https://img.realadvisor.ch/_/rs:fill:600:0:1:0/q:60/aH
-=== https://realadvisor.ch/fr/acheter/canton-fribourg
-HTTP 200 | url finale https://realadvisor.ch/fr/acheter/canton-fribourg | html 549994 | server cloudflare
-titre : Bien immobilier à vendre dans le Canton de Fribourg - 1&#x27;963 annonces
-push total 0 | push [1," 0 | flux 0
-"listing":{ dans flux 0 | dans html brut 0
-sale_price dans flux 0 | dans html 24
-property_main_type flux 0
-[ctx sale_price flux] (absent)
-[ctx listing flux] (absent)
-[debut flux] 
-[__NEXT_DATA__] false | liens detail 22
 [cloudflare/captcha] true
 [debut html] <!DOCTYPE html><html lang="fr"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" fetchPriority="high" imageSrcSet="https://img.realadvisor.ch/_/rs:fill:380:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1mcmlib3VyZy5qcGc=.webp 380w, https://img.realadvisor.ch/_/rs:fill:412:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1mcmlib3VyZy5qcGc=.webp 412w, https://img.realadvisor.ch/_/rs:fill:600:0:1:0/q:60/aH
