@@ -1,23 +1,39 @@
-== Sonde images RealAdvisor 2026-09-21T04:40:46.007Z ==
-https://realadvisor.ch/fr/acheter/commune-jaun
-HTTP 200 | html 659808 | flux 282265
-[image 0] {"id":"64dd71de-adef-11f1-841f-42010a647018","blurhash":"LGKT#qv|M_-o};E3s8Mc$cIqkDo|","file_name":"CH/64dd71de-adef-11f1-841f-42010a647018","image_hash":"0001011111111111000011111111111100000001111111110000011111111100100000011111000000000001110000000111000111110011011111000111001101111111111100110
-[basename] 64dd71de-adef-11f1-841f-42010a647018
-[html contexte 1] ncy_contact_address\":\"Hängelenweg 2, 3123, Belp\",\"agency_contact_phone_number\":\"+41 31 333 19 19\",\"visit_contact_phone_number\":null,\"visit_contact_person\":\"Sven Joss\",\"computed_surface\":109,\"lat\":46.59964,\"lng\":7.23743,\"images\":[{\"id\":\"64dd71de-adef-11f1-841f-42010a647018\",\"blurhash\":\"LGKT#qv|M_-o};E3s8Mc$cIqkDo|\",\"file_name\":\"CH/64dd71de-adef-11
-[html contexte 2] ,\"visit_contact_phone_number\":null,\"visit_contact_person\":\"Sven Joss\",\"computed_surface\":109,\"lat\":46.59964,\"lng\":7.23743,\"images\":[{\"id\":\"64dd71de-adef-11f1-841f-42010a647018\",\"blurhash\":\"LGKT#qv|M_-o};E3s8Mc$cIqkDo|\",\"file_name\":\"CH/64dd71de-adef-11f1-841f-42010a647018\",\"image_hash\":\"0001011111111111000011111111111100000001111111110000011111111100
-[flux contexte 1] Immobilien in Belp","agency_contact_address":"Hängelenweg 2, 3123, Belp","agency_contact_phone_number":"+41 31 333 19 19","visit_contact_phone_number":null,"visit_contact_person":"Sven Joss","computed_surface":109,"lat":46.59964,"lng":7.23743,"images":[{"id":"64dd71de-adef-11f1-841f-42010a647018","blurhash":"LGKT#qv|M_-o};E3s8Mc$cIqkDo|","file_name":"CH/64dd71de-adef-11f1-841f-
-[flux contexte 2] umber":"+41 31 333 19 19","visit_contact_phone_number":null,"visit_contact_person":"Sven Joss","computed_surface":109,"lat":46.59964,"lng":7.23743,"images":[{"id":"64dd71de-adef-11f1-841f-42010a647018","blurhash":"LGKT#qv|M_-o};E3s8Mc$cIqkDo|","file_name":"CH/64dd71de-adef-11f1-841f-42010a647018","image_hash":"00010111111111110000111111111111000000011111111100000111111111001000
-[img.realadvisor.ch] 342 URL distinctes
-[sources decodees] 37
-[motifs de chemin] {
- "https://storage.googleapis.com/img.realadvisor.ch/agg-v2/places/canton-fribourg.jpg": 1,
- "https://storage.googleapis.com/aggregator-images/CH/<uuid>": 28,
- "https://storage.googleapis.com/aggregator-images/IDX/progingrangier/images/6a5f73a599507.jpg": 1,
- "https://storage.googleapis.com/aggregator-images/IDX/premiumhomes/images/<H>.jpeg": 4,
- "https://storage.googleapis.com/aggregator-images/IDX/progingrangier/images/6a5f7343b4dda.jpg": 1,
- "https://storage.googleapis.com/aggregator-images/IDX/progingrangier/images/6a5f73656e13d.png": 1,
- "https://storage.googleapis.com/aggregator-images/IDX/progingrangier/images/6a5f730dc840e-0.jpg": 1
-}
-[sources contenant le basename] 1
-   https://storage.googleapis.com/aggregator-images/CH/64dd71de-adef-11f1-841f-42010a647018
-[URL imgproxy complete pour l'image 0] https://img.realadvisor.ch/_/rs:fill:380:214:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2FnZ3JlZ2F0b3ItaW1hZ2VzL0NILzY0ZGQ3MWRlLWFkZWYtMTFmMS04NDFmLTQyMDEwYTY0NzAxOA==.webp
+=== https://realadvisor.ch/fr/acheter/commune-boudry
+HTTP 200 | url finale https://realadvisor.ch/fr/acheter/commune-boudry | html 442828 | server cloudflare
+titre : Bien immobilier à vendre à Boudry - 27 annonces
+push total 0 | push [1," 0 | flux 0
+"listing":{ dans flux 0 | dans html brut 0
+sale_price dans flux 0 | dans html 24
+property_main_type flux 0
+[ctx sale_price flux] (absent)
+[ctx listing flux] (absent)
+[debut flux] 
+[__NEXT_DATA__] false | liens detail 18
+[cloudflare/captcha] true
+[debut html] <!DOCTYPE html><html lang="fr"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" fetchPriority="high" imageSrcSet="https://img.realadvisor.ch/_/rs:fill:380:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1uZXVjaGF0ZWwuanBn.webp 380w, https://img.realadvisor.ch/_/rs:fill:412:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1uZXVjaGF0ZWwuanBn.webp 412w, https://img.realadvisor.ch/_/rs:fill:600:0:1:0/q:60/aH
+=== https://realadvisor.ch/fr/acheter/commune-jaun
+HTTP 200 | url finale https://realadvisor.ch/fr/acheter/commune-jaun | html 268082 | server cloudflare
+titre : Bien immobilier à vendre à Jaun - 8 annonces
+push total 0 | push [1," 0 | flux 0
+"listing":{ dans flux 0 | dans html brut 0
+sale_price dans flux 0 | dans html 8
+property_main_type flux 0
+[ctx sale_price flux] (absent)
+[ctx listing flux] (absent)
+[debut flux] 
+[__NEXT_DATA__] false | liens detail 7
+[cloudflare/captcha] true
+[debut html] <!DOCTYPE html><html lang="fr"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" fetchPriority="high" imageSrcSet="https://img.realadvisor.ch/_/rs:fill:380:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1mcmlib3VyZy5qcGc=.webp 380w, https://img.realadvisor.ch/_/rs:fill:412:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1mcmlib3VyZy5qcGc=.webp 412w, https://img.realadvisor.ch/_/rs:fill:600:0:1:0/q:60/aH
+=== https://realadvisor.ch/fr/acheter/canton-fribourg
+HTTP 200 | url finale https://realadvisor.ch/fr/acheter/canton-fribourg | html 549994 | server cloudflare
+titre : Bien immobilier à vendre dans le Canton de Fribourg - 1&#x27;963 annonces
+push total 0 | push [1," 0 | flux 0
+"listing":{ dans flux 0 | dans html brut 0
+sale_price dans flux 0 | dans html 24
+property_main_type flux 0
+[ctx sale_price flux] (absent)
+[ctx listing flux] (absent)
+[debut flux] 
+[__NEXT_DATA__] false | liens detail 22
+[cloudflare/captcha] true
+[debut html] <!DOCTYPE html><html lang="fr"><head><meta charSet="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="preload" as="image" fetchPriority="high" imageSrcSet="https://img.realadvisor.ch/_/rs:fill:380:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1mcmlib3VyZy5qcGc=.webp 380w, https://img.realadvisor.ch/_/rs:fill:412:0:1:0/q:60/aHR0cHM6Ly9zdG9yYWdlLmdvb2dsZWFwaXMuY29tL2ltZy5yZWFsYWR2aXNvci5jaC9hZ2ctdjIvcGxhY2VzL2NhbnRvbi1mcmlib3VyZy5qcGc=.webp 412w, https://img.realadvisor.ch/_/rs:fill:600:0:1:0/q:60/aH
