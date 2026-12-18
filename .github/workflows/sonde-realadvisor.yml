@@ -6,7 +6,7 @@ name: Sonde RealAdvisor
       urls:
         description: "URL a sonder (une seule)"
         required: false
-        default: "https://realadvisor.ch/fr/acheter/commune-boudry,https://realadvisor.ch/fr/acheter/commune-jaun,https://realadvisor.ch/fr/acheter/canton-fribourg"
+        default: "https://realadvisor.ch/fr/acheter/commune-jaun"
 
 jobs:
   sonder:
@@ -25,7 +25,7 @@ jobs:
         run: |
           mkdir -p diagnostic
           node outils/sonde-flux-ra.js > diagnostic/sonde-realadvisor.txt 2>&1 || true
-          head -c 6000 diagnostic/sonde-realadvisor.txt
+          head -c 9000 diagnostic/sonde-realadvisor.txt
       - name: Publier
         if: always()
         run: |
