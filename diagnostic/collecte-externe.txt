@@ -1,8 +1,8 @@
 sources a traiter : 142
-   0 annonces |   1 pages | immobilier.ch - hauteville
+   0 annonces |   2 pages | immobilier.ch - hauteville
    0 annonces |   2 pages | immobilier.ch - marsens
    0 annonces |   3 pages | immobilier.ch - sales  (22 hors regions non telechargees)
-   0 annonces |   2 pages | immobilier.ch - pont-la-ville  (23 hors regions non telechargees)
+   0 annonces |   5 pages | immobilier.ch - pont-la-ville  (20 hors regions non telechargees)
    0 annonces |   4 pages | immobilier.ch - la-roche  (21 hors regions non telechargees)
    0 annonces |   1 pages | immobilier.ch - grandvillard
    0 annonces |   5 pages | immobilier.ch - montbovon
@@ -11,7 +11,7 @@ sources a traiter : 142
    0 annonces |   1 pages | immobilier.ch - morlon
    0 annonces |   4 pages | immobilier.ch - botterens
    0 annonces |   6 pages | immobilier.ch - cresuz
-   0 annonces |   4 pages | immobilier.ch - le-paquier  (21 hors regions non telechargees)
+   0 annonces |   5 pages | immobilier.ch - le-paquier  (20 hors regions non telechargees)
    1 annonces |  25 pages | immobilier.ch - bevaix
    0 annonces |   3 pages | immobilier.ch - gorgier
    0 annonces |   8 pages | immobilier.ch - auvernier
@@ -22,7 +22,7 @@ sources a traiter : 142
    0 annonces |   1 pages | immobilier.ch - saint-ursanne  (24 hors regions non telechargees)
    0 annonces |   1 pages | immobilier.ch - soubey
    0 annonces |   1 pages | immobilier.ch - les-enfers
-   1 annonces |   5 pages | immobilier.ch - les-genevez  (20 hors regions non telechargees)
+   0 annonces |   2 pages | immobilier.ch - les-genevez  (23 hors regions non telechargees)
    worker : 0 reponse(s) en erreur au premier essai, 0 definitive(s)
    realadvisor : 0 annonces lues, 0 photos, 0 liens de detail, 0 avec coordonnees, 0 page(s) en echec
    0 annonces | 231 pages | RealAdvisor
@@ -30,7 +30,7 @@ sources a traiter : 142
    0 annonces |   7 pages | Fidimmobil
    0 annonces |   4 pages | immobilier.ch - noiraigue
    0 annonces |   1 pages | immobilier.ch - muriaux
-   0 annonces |   1 pages | immobilier.ch - le-noirmont  (24 hors regions non telechargees)
+   2 annonces |   3 pages | immobilier.ch - le-noirmont  (22 hors regions non telechargees)
    0 annonces |  24 pages | immobilier.ch TERRAIN - Genève (canton)
    0 annonces |  41 pages | immobilier.ch TERRAIN - Jura (canton)
    1 annonces |   5 pages | immobilier.ch - travers
@@ -83,77 +83,77 @@ sources a traiter : 142
    0 annonces |   1 pages | IMMOprima AG (site propre)
    0 annonces |   4 pages | immobilier.ch - Saignelégier
    0 annonces |   4 pages | immobilier.ch - Charmey/Gruyere  (21 hors regions non telechargees)
-   0 annonces |   5 pages | immobilier.ch - Fribourg p2  (20 hors regions non telechargees)
-   1 annonces |  25 pages | immobilier.ch - montreux
-   1 annonces |   7 pages | immobilier.ch - Fribourg p3  (18 hors regions non telechargees)
-   1 annonces |   2 pages | immobilier.ch - Jura p2  (23 hors regions non telechargees)
-   1 annonces |   3 pages | immobilier.ch - Jura p3  (22 hors regions non telechargees)
+   0 annonces |   3 pages | immobilier.ch - Fribourg p2  (22 hors regions non telechargees)
+   2 annonces |  25 pages | immobilier.ch - montreux
+   0 annonces |   3 pages | immobilier.ch - Fribourg p3  (22 hors regions non telechargees)
+   0 annonces |   1 pages | immobilier.ch - Jura p2  (24 hors regions non telechargees)
+   0 annonces |   1 pages | immobilier.ch - Jura p3  (24 hors regions non telechargees)
    0 annonces |   1 pages | acheter-louer.ch - Gruyère  [HTTP 403]
-   0 annonces |   3 pages | immobilier.ch - la-tour-de-treme  (22 hors regions non telechargees)
+   0 annonces |   4 pages | immobilier.ch - la-tour-de-treme  (21 hors regions non telechargees)
    0 annonces |   6 pages | immobilier.ch - vuadens
    0 annonces |   2 pages | immobilier.ch - echarlens
    0 annonces |  25 pages | immobilier.ch - sorens
    0 annonces |   2 pages | immobilier.ch - corbieres
    1 annonces |  12 pages | immobilier.ch - peseux
-   6 annonces |  18 pages | immobilier.ch - le-locle  (7 hors regions non telechargees)
-   3 annonces |  17 pages | immobilier.ch - la-sagne  (8 hors regions non telechargees)
-   1 annonces |  14 pages | immobilier.ch - colombier  (11 hors regions non telechargees)
-   3 annonces |  15 pages | immobilier.ch - saint-aubin  (10 hors regions non telechargees)
-   1 annonces |  12 pages | immobilier.ch - hauterive  (13 hors regions non telechargees)
-   3 annonces |  15 pages | immobilier.ch - motiers  (10 hors regions non telechargees)
-   4 annonces |  16 pages | immobilier.ch - cressier  (9 hors regions non telechargees)
-   3 annonces |   4 pages | immobilier.ch - rochefort
+   4 annonces |  17 pages | immobilier.ch - colombier  (8 hors regions non telechargees)
+   1 annonces |  14 pages | immobilier.ch - saint-aubin  (11 hors regions non telechargees)
+   2 annonces |  14 pages | immobilier.ch - hauterive  (11 hors regions non telechargees)
+   0 annonces |   4 pages | immobilier.ch - rochefort
    0 annonces |  24 pages | immobilier.ch - riaz
-   3 annonces |   7 pages | immobilier.ch - les-brenets
-   4 annonces |  13 pages | immobilier.ch - boudry
    3 annonces |  25 pages | immobilier.ch - cortaillod
-   1 annonces |  12 pages | immobilier.ch - corcelles  (13 hors regions non telechargees)
-   3 annonces |  25 pages | immobilier.ch - bulle
-   1 annonces |  17 pages | immobilier.ch - la-chaux-de-fonds  (8 hors regions non telechargees)
-   3 annonces |  13 pages | immobilier.ch - fleurier
-   2 annonces |  10 pages | immobilier.ch - Vaud (canton)  (15 hors regions non telechargees)
-   2 annonces |  13 pages | immobilier.ch - la-tour-de-peilz  (12 hors regions non telechargees)
-   2 annonces |  10 pages | immobilier.ch - vully-les-lacs  (15 hors regions non telechargees)
+   3 annonces |  16 pages | immobilier.ch - corcelles  (9 hors regions non telechargees)
+   3 annonces |  12 pages | immobilier.ch - la-chaux-de-fonds  (13 hors regions non telechargees)
+   2 annonces |   9 pages | immobilier.ch - Vaud (canton)  (16 hors regions non telechargees)
+   2 annonces |   9 pages | immobilier.ch - la-tour-de-peilz  (16 hors regions non telechargees)
+   2 annonces |   9 pages | immobilier.ch - vully-les-lacs  (16 hors regions non telechargees)
    2 annonces |  39 pages | immobilier.ch TERRAIN - Fribourg
    2 annonces |  37 pages | immobilier.ch TERRAIN - Berne (canton)
-   3 annonces |  15 pages | immobilier.ch - Neuchatel p4  (10 hors regions non telechargees)
-   1 annonces |  12 pages | immobilier.ch - les-ponts-de-martel  (13 hors regions non telechargees)
-   2 annonces |  13 pages | immobilier.ch - le-landeron  (12 hors regions non telechargees)
-   2 annonces |  14 pages | immobilier.ch - cornaux  (11 hors regions non telechargees)
-   3 annonces |  16 pages | immobilier.ch - saint-blaise  (9 hors regions non telechargees)
-   0 annonces |   3 pages | immobilier.ch - le-bemont  (22 hors regions non telechargees)
-   0 annonces |   2 pages | immobilier.ch - lajoux  (23 hors regions non telechargees)
+   2 annonces |  15 pages | immobilier.ch - les-ponts-de-martel  (10 hors regions non telechargees)
+   0 annonces |  12 pages | immobilier.ch - le-landeron  (13 hors regions non telechargees)
+   1 annonces |  14 pages | immobilier.ch - cornaux  (11 hors regions non telechargees)
+   1 annonces |  15 pages | immobilier.ch - saint-blaise  (10 hors regions non telechargees)
+   0 annonces |   1 pages | immobilier.ch - le-bemont  (24 hors regions non telechargees)
+   0 annonces |   1 pages | immobilier.ch - lajoux  (24 hors regions non telechargees)
    1 annonces |  13 pages | immobilier.ch - prangins
-   1 annonces |  25 pages | immobilier.ch - gland
+   0 annonces |  25 pages | immobilier.ch - gland
    0 annonces |  25 pages | immobilier.ch - rolle
    1 annonces |  25 pages | immobilier.ch - lutry
-   2 annonces |  25 pages | immobilier.ch - vevey
+   0 annonces |  25 pages | immobilier.ch - vevey
    1 annonces |  25 pages | immobilier.ch - chexbres
    1 annonces |   6 pages | immobilier.ch - morat
-   1 annonces |  14 pages | immobilier.ch - biel-bienne
+   0 annonces |  13 pages | immobilier.ch - biel-bienne
    1 annonces |   4 pages | immobilier.ch - la-neuveville  (21 hors regions non telechargees)
-   1 annonces |   4 pages | immobilier.ch - thoune  (21 hors regions non telechargees)
+   0 annonces |   1 pages | immobilier.ch - thoune  (24 hors regions non telechargees)
    1 annonces |  19 pages | immobilier.ch TERRAIN - Neuchatel
+   1 annonces |  11 pages | immobilier.ch - le-locle  (14 hors regions non telechargees)
+   3 annonces |  15 pages | immobilier.ch - cressier  (10 hors regions non telechargees)
+   4 annonces |  12 pages | immobilier.ch - boudry
+   3 annonces |  12 pages | immobilier.ch - Neuchatel p4  (13 hors regions non telechargees)
+   6 annonces |  25 pages | immobilier.ch - bulle
+   3 annonces |  13 pages | immobilier.ch - fleurier
 navigateur demarre
    1 annonces |  26 pages | Gruyère Immo SA (site propre)
    1 annonces |   3 pages | immobilier.ch - Gruyères/Broc
-   0 annonces |   2 pages | immobilier.ch - Jura (canton)  (23 hors regions non telechargees)
-   1 annonces |   5 pages | immobilier.ch - Fribourg p4  (20 hors regions non telechargees)
-   1 annonces |   6 pages | immobilier.ch - Fribourg p5  (19 hors regions non telechargees)
-   0 annonces |   6 pages | immobilier.ch - Fribourg p6  (19 hors regions non telechargees)
-   2 annonces |  14 pages | immobilier.ch - Neuchatel p5  (11 hors regions non telechargees)
+   0 annonces |   1 pages | immobilier.ch - Jura (canton)  (24 hors regions non telechargees)
+   0 annonces |   6 pages | immobilier.ch - Fribourg p4  (19 hors regions non telechargees)
+   0 annonces |   6 pages | immobilier.ch - Fribourg p5  (19 hors regions non telechargees)
+   0 annonces |   7 pages | immobilier.ch - Fribourg p6  (18 hors regions non telechargees)
+   2 annonces |  17 pages | immobilier.ch - Neuchatel p5  (8 hors regions non telechargees)
    1 annonces |   9 pages | immobilier.ch - broc
    1 annonces |  15 pages | immobilier.ch - vaulruz
    1 annonces |   5 pages | immobilier.ch - enney
    1 annonces |   9 pages | immobilier.ch - albeuve
    1 annonces |   3 pages | immobilier.ch - gruyeres
+   5 annonces |  41 pages | immobilier.ch TERRAIN - Vaud (canton)
+   1 annonces |  14 pages | immobilier.ch - Neuchatel  (11 hors regions non telechargees)
   11 annonces |  20 pages | immobilier.ch - couvet
-   4 annonces |  15 pages | immobilier.ch - Neuchatel p2  (10 hors regions non telechargees)
-   5 annonces |  15 pages | immobilier.ch - Neuchatel p3  (10 hors regions non telechargees)
-   2 annonces |  41 pages | immobilier.ch TERRAIN - Vaud (canton)
-   4 annonces |  25 pages | immobilier.ch (portail romand)
-   2 annonces |  15 pages | immobilier.ch - Neuchatel  (10 hors regions non telechargees)
+   3 annonces |  15 pages | immobilier.ch - Neuchatel p3  (10 hors regions non telechargees)
+   3 annonces |  25 pages | immobilier.ch (portail romand)
+   6 annonces |  16 pages | immobilier.ch - Neuchatel p2  (9 hors regions non telechargees)
+   0 annonces |   7 pages | immobilier.ch - les-brenets
+   3 annonces |  13 pages | immobilier.ch - motiers  (12 hors regions non telechargees)
+   3 annonces |  13 pages | immobilier.ch - la-sagne  (12 hors regions non telechargees)
 navigateur ferme
 
-TOTAL : 123 annonces sur 1715 pages telechargees en 24 min
-recalcul : {"ok":true,"biens":107,"rescues":0}
+TOTAL : 109 annonces sur 1688 pages telechargees en 40 min
+recalcul : {"ok":true,"biens":104,"rescues":0}
